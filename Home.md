@@ -27,5 +27,4 @@ Detailed documentation for each class in the OpenMindat package is available on 
 
 ## Community
 
-- **Discussions**: Join the conversation in our [Discussions](https://github.com/ChuBL/OpenMindat/discussions) forum, where you can ask questions, share ideas, and more.
 - **Contact Us**: If you have specific queries or need further assistance, please contact [jiyinz@uidaho.edu](mailto:jiyinz@uidaho.edu).
