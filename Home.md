@@ -23,7 +23,6 @@ Detailed documentation for each class in the OpenMindat package is available on 
 
 ## Support and Contribution
 
-- **Troubleshooting**: For common issues and their solutions, visit our [FAQs](https://github.com/ChuBL/OpenMindat/wiki/FAQs) page.
 - **Reporting Issues**: Encountered a bug or have a feature request? Please post it on our [Issues](https://github.com/ChuBL/OpenMindat/issues) page.
 - **Contributing**: Interested in contributing to OpenMindat? Check out our [Contribution Guidelines](https://github.com/ChuBL/OpenMindat/wiki/Contribution-Guidelines) for more information.
 
