@@ -1,7 +1,5 @@
 # GeomaterialRetriever Class Documentation
 
-Go back to [Home](https://github.com/ChuBL/OpenMindat/wiki/Home).
-
 ## Overview
 The `GeomaterialRetriever` class is a comprehensive tool for querying geomaterial data from the Mindat API. It offers a range of methods to set specific query parameters, allowing for detailed information retrieval about various geomaterials, including minerals and rocks. This class supports method chaining for complex queries and provides functionalities to save the query results either to a specified directory or the current directory.
 
@@ -433,4 +431,7 @@ gr = GeomaterialRetriever()
 gr.density_max('9').density_min(8).saveto("/path/to/directory")
 ```
 
-Go back to [Home](https://github.com/ChuBL/OpenMindat/wiki/Home).
+## Additional Information
+For more details, please refer to the [Mindat API documentation](https://api.mindat.org/schema/redoc/).
+
+[Back to Top](#GeomaterialRetriever-Class-Documentation)
