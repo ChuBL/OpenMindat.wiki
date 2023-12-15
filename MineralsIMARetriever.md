@@ -1,5 +1,3 @@
-[Top](#top-of-page)
-
 # MineralsIMARetriever Class Documentation
 
 ## Overview
@@ -133,4 +131,4 @@ mir.q("quartz").save()
 ## Additional Information
 For more details, please refer to the [Mindat API documentation](https://api.mindat.org/schema/redoc/).
 
-[Back to Top](#top-of-page)
+[Back to Top](#MineralsIMARetriever-Class-Documentation)
