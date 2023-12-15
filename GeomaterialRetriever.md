@@ -1,3 +1,5 @@
+Go back to [Home](https://github.com/ChuBL/OpenMindat/wiki/Home).
+
 # GeomaterialRetriever Class Documentation
 
 ## Overview
@@ -430,3 +432,5 @@ gr.cleavagetype('Distinct/Good').colour('blue').crystal_system(["Amorphous", "He
 gr = GeomaterialRetriever()
 gr.density_max('9').density_min(8).saveto("/path/to/directory")
 ```
+
+Go back to [Home](https://github.com/ChuBL/OpenMindat/wiki/Home).
