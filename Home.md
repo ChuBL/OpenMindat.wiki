@@ -18,6 +18,7 @@ Detailed documentation for each class in the OpenMindat package is available on 
 1. [GeomaterialRetriever](https://github.com/ChuBL/OpenMindat/wiki/GeomaterialRetriever): A class for performing detailed queries on geomaterials.
 2. [MineralsIMARetriever](https://github.com/ChuBL/OpenMindat/wiki/MineralsIMARetriever): A class for querying mineral data based on IMA status and other parameters.
 3. [GeomaterialSearchRetriever](https://github.com/ChuBL/OpenMindat/wiki/GeomaterialSearchRetriever): A class for searching geomaterials using specific keywords.
+4. [LocalitiesRetriever](https://github.com/ChuBL/OpenMindat/wiki/LocalitiesRetriever): A class for retrieving localities using detailed queries.
 
 
 ## Support and Contribution
