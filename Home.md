@@ -15,9 +15,10 @@ This Wiki serves as your guide to using the OpenMindat package effectively. Belo
 
 Detailed documentation for each class in the OpenMindat package is available on the following pages:
 
-1. [MineralsIMARetriever](https://github.com/ChuBL/OpenMindat/wiki/MineralsIMARetriever): A class for querying mineral data based on IMA status and other parameters.
-2. [GeomaterialSearchRetriever](https://github.com/ChuBL/OpenMindat/wiki/GeomaterialSearchRetriever): A class for searching geomaterials using specific keywords.
-3. [GeomaterialRetriever](https://github.com/ChuBL/OpenMindat/wiki/GeomaterialRetriever): A class for performing detailed queries on geomaterials.
+1. [GeomaterialRetriever](https://github.com/ChuBL/OpenMindat/wiki/GeomaterialRetriever): A class for performing detailed queries on geomaterials.
+2. [MineralsIMARetriever](https://github.com/ChuBL/OpenMindat/wiki/MineralsIMARetriever): A class for querying mineral data based on IMA status and other parameters.
+3. [GeomaterialSearchRetriever](https://github.com/ChuBL/OpenMindat/wiki/GeomaterialSearchRetriever): A class for searching geomaterials using specific keywords.
+
 
 ## Support and Contribution
 
