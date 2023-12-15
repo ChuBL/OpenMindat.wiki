@@ -1,3 +1,0 @@
-TBD...
-
-Go back to [Home](https://github.com/ChuBL/OpenMindat/wiki/Home).
