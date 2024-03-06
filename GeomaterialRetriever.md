@@ -402,10 +402,11 @@ Sets the variety of the geomaterial query.
   gr.varietyof(456)
   ```
 
-### 44. `saveto(OUTDIR)` / `save()`
+### 44. `saveto(OUTDIR, FILE_NAME)` / `save(FILE_NAME)`
 Executes the query and saves the results.
 - **Parameters:**
   - `OUTDIR (str)`: Optional. The directory path where the results will be saved.
+  - `FILE_NAME (str)`: Optional. Name of the file where the results will be saved.
 - **Example Usage:**
   ```python
   gr.saveto("/path/to/directory")
@@ -415,8 +416,8 @@ Executes the query and saves the results.
 ## Saving Query Results
 The class provides two methods to save the retrieved data:
 
-- `save()`: Saves the query results to the current directory.
-- `saveto(OUTDIR)`: Saves the query results to a specified directory.
+- `save(FILE_NAME)`: Saves the query results to the current directory.
+- `saveto(OUTDIR, FILE_NAME)`: Saves the query results to a specified directory.
 
 ## Examples
 Here are some examples of using the `GeomaterialRetriever` class to perform complex queries:
@@ -428,7 +429,7 @@ gr.cleavagetype('Distinct/Good').colour('blue').crystal_system(["Amorphous", "He
 
 # Example 2: Setting density range and saving to a specific directory
 gr = GeomaterialRetriever()
-gr.density_max('9').density_min(8).saveto("/path/to/directory")
+gr.density_max('9').density_min(8).saveto("/path/to/directory", "Geomaterial_Density_8-9")
 ```
 
 ## Additional Information
