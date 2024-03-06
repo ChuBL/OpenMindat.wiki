@@ -82,13 +82,15 @@ Sets the last updated datetime for the query.
 - Returns: self
 - Example: `lr.updated_at('2022-01-01 12:00:00')`
 
-### saveto(OUTDIR)
+### saveto(OUTDIR, FILE_NAME)
 Executes the query and saves the results to a specified directory.
 - `OUTDIR` (str): Directory path.
+- `FILE_NAME` (str): Optional. Name of the file where the results will be saved.
 - Returns: None
 
-### save()
+### save(FILE_NAME)
 Executes the query and saves the results to the current directory.
+- `FILE_NAME` (str): Optional. Name of the file where the results will be saved.
 - Returns: None
 
 ## Additional Information
