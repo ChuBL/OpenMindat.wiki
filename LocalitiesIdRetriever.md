@@ -1,0 +1,38 @@
+# LocalitiesIdRetriever Class Documentation
+
+## Overview
+The `LocalitiesIdRetriever` class in the `openmindat` package is designed for querying locality data from the Mindat API by Id. The class supports method chaining for flexible query building and provides functionalities to save the queried data.
+
+## Usage
+Create an instance of the `LocalitiesIdRetriever` class and use its methods to set up your search Id and retrieve data.
+
+### Example
+```python
+from openmindat import LocalitiesIdRetriever
+
+lidr = LocalitiesIdRetriever()
+lidr.id(2).saveto("/path/to/directory", "Locality_Id_2")
+```
+
+## Methods
+
+### id(ID)
+Declares Id to search for.
+- `ID` (int): specified Id.
+- Returns: self
+
+### saveto(OUTDIR, FILE_NAME)
+Executes the query and saves the results to a specified directory.
+- `OUTDIR` (str): Directory path.
+- `FILE_NAME` (str): file name.
+- Returns: None
+
+### save(FILE_NAME)
+Executes the query and saves the results to the current directory.
+- `FILE_NAME` (str): file name
+- Returns: None
+
+## Additional Information
+For more details, please refer to the [Mindat API documentation](https://api.mindat.org/schema/redoc/).
+
+[Back to Top](#LocalitiesIdRetriever-Class-Documentation)
