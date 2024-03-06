@@ -105,13 +105,14 @@ Sets the filter for the last updated date and time of the geomaterials.
   mir.updated_at('2022-01-01 12:00:00')
   ```
 
-### 12. `saveto(OUTDIR)` / `save()`
+### 12. `saveto(OUTDIR, FILE_NAME)` / `save(FILE_NAME)`
 Executes the query and saves the results to the specified directory or current directory.
 - **Parameters:**
   - `OUTDIR (str)`: Optional. Directory path for saving results.
+  - `FILE_NAME (str)`: Optional. Name of the file where the results will be saved.
 - **Example:**
   ```python
-  mir.saveto("/path/to/directory")
+  mir.saveto("/path/to/directory", "example_file")
   mir.save()
   ```
 
@@ -125,7 +126,7 @@ mir.ima(1).fields("id,name,ima_formula").saveto("/path/to/minerals_data")
 
 # Example 2: Search for minerals by name and save the results
 mir = MineralsIMARetriever()
-mir.q("quartz").save()
+mir.q("quartz").save("quartz_results")
 ```
 
 ## Additional Information
