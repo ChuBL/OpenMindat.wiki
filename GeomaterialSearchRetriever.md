@@ -30,29 +30,33 @@ Updates the search parameters for the geomaterials based on the provided keyword
 gsr.geomaterials_search("amethyst, purple, crystal")
 ```
 
-### saveto(OUTDIR)
+### saveto(OUTDIR, FILE_NAME)
 Executes the search query and saves the data to the specified directory.
 
 #### Parameters:
-- `OUTDIR` (str): The directory path where the retrieved geomaterials will be saved. If not provided, the current directory is used.
+- `OUTDIR` (str): Optional. The directory path where the retrieved geomaterials will be saved. If not provided, the current directory is used.
+- `FILE_NAME` (str): Optional. Name of the file to save results to.
 
 #### Returns:
 - None
 
 #### Example:
 ```python
-gsr.saveto("/path/to/save/data")
+gsr.saveto("/path/to/save/data", "example_file")
 ```
 
-### save()
+### save(FILE_NAME)
 Executes the search query and saves the data to the current directory.
+
+#### Parameters:
+- `FILE_NAME` (str): Optional. Name of the file to save results to.
 
 #### Returns:
 - None
 
 #### Example:
 ```python
-gsr.save()
+gsr.save("example_file")
 ```
 
 ## Additional Information
