@@ -34,7 +34,7 @@ Executes the query and saves the results to the current directory.
 
 ### get_list()
 Executes the query and saves the results to an object.
-- Returns: Dictionary
+- Returns: List of Dictionaries
 
 ## Additional Information
 For more details, please refer to the [Mindat API documentation](https://api.mindat.org/schema/redoc/).
