@@ -93,6 +93,9 @@ Executes the query and saves the results to the current directory.
 - `FILE_NAME` (str): Optional. Name of the file where the results will be saved.
 - Returns: None
 
+### get_list()
+Executes the query and saves the results to an object.
+- Returns: List of Dictionaries
 
 ## Additional Information
 For more details, please refer to the [Mindat API documentation](https://api.mindat.org/schema/redoc/).
