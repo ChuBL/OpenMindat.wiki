@@ -429,7 +429,7 @@ The class provides three methods to save the retrieved data:
 
 - `save(FILE_NAME)`: Saves the query results to the current directory.
 - `saveto(OUTDIR, FILE_NAME)`: Saves the query results to a specified directory.
-- `get_list()`: Saves the query results to a variable.
+- `get_list()`: Saves the query results as a list of dictionaries.
 
 ## Examples
 Here are some examples of using the `GeomaterialRetriever` class to perform complex queries:
