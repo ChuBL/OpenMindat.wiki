@@ -52,4 +52,4 @@ Executes the query and saves the results to an object.
 ## Additional Information
 For more details, please refer to the [Mindat API documentation](https://api.mindat.org/schema/redoc/).
 
-[Back to Top](#LocalitiesStaturRetriever-Class-Documentation)
+[Back to Top](#LocalitiesStatusRetriever-Class-Documentation)
