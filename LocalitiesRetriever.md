@@ -93,6 +93,7 @@ Executes the query and saves the results to the current directory.
 - `FILE_NAME` (str): Optional. Name of the file where the results will be saved.
 - Returns: None
 
+
 ## Additional Information
 For more details, please refer to the [Mindat API documentation](https://api.mindat.org/schema/redoc/).
 
