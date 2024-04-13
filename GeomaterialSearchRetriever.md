@@ -58,6 +58,13 @@ Executes the search query and saves the data to the current directory.
 ```python
 gsr.save("example_file")
 ```
+### get_list()
+Executes the query and saves the results to an object.
+- Returns: List of Dictionaries
+#### Example:
+```python
+print(gsr.get_list())
+```
 
 ## Additional Information
 For more details, please refer to the [Mindat API documentation](https://api.mindat.org/schema/redoc/).
