@@ -32,9 +32,9 @@ Executes the query and saves the results to the current directory.
 - `FILE_NAME` (str): file name
 - Returns: None
 
-### get_list()
+### get_dict()
 Executes the query and saves the results to an object.
-- Returns: List of Dictionaries
+- Returns: Dictionary
 
 ## Additional Information
 For more details, please refer to the [Mindat API documentation](https://api.mindat.org/schema/redoc/).
