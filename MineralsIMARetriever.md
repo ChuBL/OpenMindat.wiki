@@ -116,9 +116,9 @@ Executes the query and saves the results to the specified directory or current d
   mir.save()
   ```
 
-### 13. `get_list()`
+### 13. `get_dict()`
 Executes the query and saves the results to an object.
-- Returns: List of Dictionaries
+- Returns: Dictionary
 
 ## Examples
 Below are some examples to demonstrate the usage of the `MineralsIMARetriever` class in various scenarios.
