@@ -413,15 +413,15 @@ Executes the query and saves the results.
   gr.save()
   ```
 
-### 45. `get_list()`
+### 45. `get_dict()`
 Executes the query and query and saves the results to an object.
 - **Parameters:**
   - None
 - **Returns:**
-  - list of dictionaries
+  - Dictionary
 - **Example Usage:**
   ```python
-  gemstones = gr.q("gemstone").get_list()
+  gemstones = gr.q("gemstone").get_dict()
   ```
 
 ## Saving Query Results
@@ -429,7 +429,7 @@ The class provides three methods to save the retrieved data:
 
 - `save(FILE_NAME)`: Saves the query results to the current directory.
 - `saveto(OUTDIR, FILE_NAME)`: Saves the query results to a specified directory.
-- `get_list()`: Saves the query results as a list of dictionaries.
+- `get_dict()`: Saves the query results as a dictionary.
 
 ## Examples
 Here are some examples of using the `GeomaterialRetriever` class to perform complex queries:
@@ -445,7 +445,7 @@ gr.density_max('9').density_min(8).saveto("/path/to/directory", "Geomaterial_Den
 
 # Examples 3; setting results to look for "gemstone" keywork and saving to a variable
 gr = GeomaterialRetriever()
-gemstones = gr.q("gemstone").get_list()
+gemstones = gr.q("gemstone").get_dict()
 
 
 ```
