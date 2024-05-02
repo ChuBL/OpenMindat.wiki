@@ -58,12 +58,12 @@ Executes the search query and saves the data to the current directory.
 ```python
 gsr.save("example_file")
 ```
-### get_list()
+### get_dict()
 Executes the query and saves the results to an object.
-- Returns: List of Dictionaries
+- Returns: Dictionary 
 #### Example:
 ```python
-print(gsr.get_list())
+print(gsr.get_dict())
 ```
 
 ## Additional Information
